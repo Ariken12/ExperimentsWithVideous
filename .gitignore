@@ -1,0 +1,9 @@
+*.pyc
+*.vscode*
+**__pycache__**
+video.mp4
+result_with_music**
+good_result**
+test*
+old*
+debug**
